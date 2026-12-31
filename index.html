@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#212120">
+<meta name="description" content="A balcony vessel for a passing shower. An interactive study of notched clay, a disappearing blue horizon and the limits of an image.">
+<title>After the Rain — A memory in clay</title>
+<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section id="object" class="studio" aria-labelledby="title">
+  <div class="studio-art" aria-hidden="true"><div class="registered"><img src="dry.webp" alt="A pale digital colour study of the vessel’s folded ceramic fins" width="864" height="1152"><img src="rain.webp" alt="The proposed blue tide across the base of the fins" width="864" height="1152" class="wet" fetchpriority="high"></div></div>
+  <div class="mast"><span lang="vi">Sau cơn mưa</span><nav aria-label="Field notes"><a href="#path">Water path</a><a href="#process">Process</a></nav></div>
+  <div class="name"><h1 id="title" class="ts-title">After the <br>Rain</h1>
+  <p>A ceramic vessel that would remember a shower just long enough for you to get home.</p></div>
+  <div class="control">
+    <label for="tide">Fade the blue trace</label>
+    <span id="trace-description" hidden>A blue waterline appears across the feet of stepped ivory ceramic fins. Move toward Dry to fade it, or Rain to restore it.</span>
+    <input type="range" id="tide" min="0" max="100" value="100" aria-describedby="trace-description disclosure" aria-valuetext="Saturated colour study">
+    <div class="stages"><span>Dry</span><span>Rain</span></div>
+  </div>
+  <a class="down ts-button" href="#path"><span>Follow a drop</span><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+  <small id="disclosure">AI concept study · 2026</small>
+</section>
+<section class="path" id="path" aria-labelledby="water">
+  <div class="text"><h2 id="water">One drop, <br>many roofs.</h2><p>A tiled roof passes rain from one edge to the next. This small balcony piece borrows that gesture. A sloping lip gathers water above a row of notches. Each fin is a little lower than the one behind it.</p><p>The last drop lands in a shallow tray. That’s where the second half of its journey begins.</p></div>
+  <figure><img src="lip.webp" width="589" height="504" loading="lazy" alt="A bead of water hangs over a channel cut into successive ceramic arches."><figcaption>The lip and the first notches, enlarged.</figcaption></figure>
+</section>
+<section class="horizon" aria-labelledby="colour">
+  <div class="lede"><h2 id="colour">The colour climbs.</h2><p>Water could wick up the porous feet of the fins. The proposal pairs a blue underlayer with a pale, water-responsive surface that would turn translucent when wet. As it dries, the blue would slip from view.</p></div>
+  <figure><img src="study.webp" alt="Four proposed ceramic sections show unmarked ivory, a low blue edge, a high tide of colour, and a fading trace." width="1344" height="756" loading="lazy"><figcaption>Four imagined states of the same surface. AI-generated material study, not measured samples.</figcaption></figure>
+</section>
+<section class="process" id="process" aria-labelledby="iteration">
+  <div class="notes"><h2 id="iteration">Opening <br>the vessel.</h2><p>The first AI rendering hid the drop inside a cup. It was easy to see the ribs, but hard to tell where water would go.</p><p>A second prompt cut the cup open, widened the fins and stepped the edges. Now the eye can follow the drop before it falls.</p></div>
+  <div class="forms"><figure><img src="first.webp" alt="The first closed cup with tightly spaced vertical ribs." loading="lazy" width="864" height="1152"><figcaption>Early study · Enclosed cup</figcaption></figure><figure><img src="rain.webp" alt="Revised design: a sloping channel leading to an exposed stack of ceramic fins." width="864" height="1152" loading="lazy"><figcaption>Revision · Open spillway</figcaption></figure></div>
+</section>
+<section class="proof" aria-labelledby="limit"><h2 id="limit">Will it fade?</h2><div><p>That’s the part an image can’t answer. A physical prototype would start with small fired tiles. Can the blue vanish between showers in humid air? Does it leave a stain after the twentieth wetting? Does the coating stay put in runoff?</p><p>Until those tests, the waterline is a proposal. The light and the wet clay here are imagined.</p></div></section>
+<figure class="balcony"><img src="city.webp" width="1344" height="756" alt="A view of the imagined vessel on a wet parapet above tiled roofs in Vietnam." loading="lazy"><figcaption>A balcony after a shower. AI-generated setting.</figcaption></figure>
+</main>
+<footer><h2>Making the study</h2><p>A language model helped develop the concept, text and web interaction. Nano Banana generated the cup, spillway, four surface states and balcony view. The control overlays a colour-adjusted copy of a single image, so its edges hold still as the blue changes. It shows a design intention, not a recording.</p><a href="#object">Back to the vessel <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a></footer>
+<script src="tide.js"></script>
+</body>
+</html>
